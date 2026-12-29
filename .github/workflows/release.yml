@@ -18,7 +18,7 @@ jobs:
           python-version: "3.12"
       - run: python3 tools/build.py
       - name: Create GitHub release
-        uses: softprops/action-gh-release@72f2c25fcb47643c292f7107632f7a47c1df5cd8
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5
         with:
           files: |
             dist/recoupr-out-of-network-claims.zip
